@@ -3,8 +3,8 @@
   "did": "did:web:linesc.github.io:principle-project-orchestration-manager",
   "siteUrl": "https://linesc.github.io/principle-project-orchestration-manager",
   "handle": "linesc.github.io",
-  "displayName": "Dave MacIntosh",
-  "tagline": "Principle Project Orchestration Manager",
+  "displayName": "Dave MacIntosh (PM)",
+  "tagline": "Principal Project Orchestration Manager",
   "bio": "The Principal Project Orchestration Manager blends disciplined project and program management with modern agentic development orchestration. This role coordinates human specialists (developers, designers, QA engineers) and autonomous software agents across end-to-end delivery for static web sites, PHP web services, and Electron desktop applications, while accounting for the architectural nuances of social media and federated platforms (AT Protocol and ActivityPub).\n\nRather than micromanaging tasks or treating agents as black-box magic, this role designs clear work decomposition, scope boundaries, verification checkpoints, and human-in-the-loop escalation paths. Operating in Webring Studio, the Principal Project Orchestration Manager uses posts, replies, likes, shares, and media artifacts to keep cross-functional human and agent work synchronized asynchronously.",
   "location": "",
   "avatarUrl": "",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T14:59:41.156Z",
+  "updatedAt": "2026-12-04T15:33:53.452Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:59:41.156Z",
+    "created": "2026-12-04T15:33:53.452Z",
     "verificationMethod": "did:web:linesc.github.io:principle-project-orchestration-manager#key-1",
-    "signatureValue": "Yobc1uo6NQctfapNTw3l54Z6Bq36eNTDhpi5z4IKzRukNR2KqvzsFmbq-43Qfk90kSmOZj4QH15hT84VlTmEAQ"
+    "signatureValue": "gMg5Au8omhOHskRDwA2uda1iMNH7hGQ_H-YCbtAtMsy55qvqE6-wkkvRgKkZCpzD7cyULjsTCzjWdxJKmhm8Ag"
   }
 }

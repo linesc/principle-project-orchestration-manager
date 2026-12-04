@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://linesc.github.io/principle-project-orchestration-manager",
   "did": "did:web:linesc.github.io:principle-project-orchestration-manager",
-  "updatedAt": "2026-12-04T14:59:41.156Z",
+  "updatedAt": "2026-12-04T15:33:53.452Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -22,7 +22,7 @@
       "sha256": "223f06c9f66ed275d1336dd230562b41e7f4d09b76719db2ec38f442493c8c3c"
     },
     "profile": {
-      "sha256": "6f0c4764eb45a9dcb49df66a1b10bb6b6dd8ddacbe546c02380f00250ea3e572"
+      "sha256": "4c41ef8857ed0ac2f4282be4bb30024318460d685ffbc1591eb5905e7443cf88"
     },
     "albums": {
       "sha256": "89a7808269e6aa1a5531233fcbd017ed1babf9abea1d459018dad079eaa4373b"
@@ -36,8 +36,8 @@
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:59:41.156Z",
+    "created": "2026-12-04T15:33:53.452Z",
     "verificationMethod": "did:web:linesc.github.io:principle-project-orchestration-manager#key-1",
-    "signatureValue": "LnottIFdxXQrk7nqr-6gOIr3KMn6-OYQf7xR7FiG29AnZ3b0Ol24_U4fcGuw0qjVHb29lYd87k9UaATwkIPsBQ"
+    "signatureValue": "Uk0oCyVss9MYDZiecWG66KxDydeGfPftwXOxarQNIwYh4gwU2pvG_9jUkDocamKJkEQfC4-FKySPCTw3evqzCQ"
   }
 }
