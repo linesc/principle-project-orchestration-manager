@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://linesc.github.io/principle-project-orchestration-manager",
+  "did": "did:web:linesc.github.io:principle-project-orchestration-manager",
+  "updatedAt": "2026-12-04T14:13:49.007Z",
+  "friends": [],
+  "webrings": [],
+  "endorsements": [],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T14:13:49.007Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-project-orchestration-manager#key-1",
+    "signatureValue": "JI0pkx6O0fkBGHecSCTzMmwP4j_zpTq4Pk93yXcbuMeadZPOtLFvLawL0Vf7fmGgcVI9G5a1d7C6G2eIDks6BA"
+  }
+}
